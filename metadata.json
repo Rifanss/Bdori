@@ -1,0 +1,6 @@
+{
+  "name": "Remix: قائمة الخدمات والأسعار",
+  "description": "موقع لعرض قائمة الخدمات والأسعار مع جدول تفاعلي لإضافة وتعديل الخدمات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
